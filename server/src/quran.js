@@ -23,8 +23,10 @@ function waitForTurn() {
 
 export async function fetchUpstream(path, canRetry = true) {
   await waitForTurn();
-  const res = await fetch(`${TEXT_API}${path}`, { signal: AbortSignal.timeout(60_000) });
-  if (res.status === 429 && canRetry) {
+  const res = await fetch(`${TEXT_API}${path}`, { signal: AbortSignal.timeout(60_000) }).catch((err) => {
+    if (!canRetry) throw err;
+  });
+  if (canRetry && (!res || res.status === 429)) {
     await new Promise((resolve) => setTimeout(resolve, 1000));
     return fetchUpstream(path, false);
   }

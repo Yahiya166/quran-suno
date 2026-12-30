@@ -2,8 +2,8 @@
   "metadata": {
     "projectName": "Suno Quran",
     "generatedAt": "2026-12-30T11:24:25.461Z",
-    "totalNodes": 38,
-    "totalEdges": 94,
+    "totalNodes": 44,
+    "totalEdges": 113,
     "nodeTypes": [
       "App",
       "Component",
@@ -366,6 +366,67 @@
       "file": "client/src/lib/pageMeta.js",
       "exports": [
         "usePageMeta"
+      ]
+    },
+    {
+      "id": "client/src/components/JourneyQuestion.jsx",
+      "label": "JourneyQuestion",
+      "type": "Component",
+      "file": "client/src/components/JourneyQuestion.jsx",
+      "exports": [
+        "JourneyQuestion"
+      ]
+    },
+    {
+      "id": "client/src/components/JourneyResult.jsx",
+      "label": "JourneyResult",
+      "type": "Component",
+      "file": "client/src/components/JourneyResult.jsx",
+      "exports": [
+        "JourneyResult"
+      ]
+    },
+    {
+      "id": "client/src/lib/audio.js",
+      "label": "audio",
+      "type": "Library",
+      "file": "client/src/lib/audio.js",
+      "exports": [
+        "audioUrl"
+      ]
+    },
+    {
+      "id": "client/src/lib/quiz.js",
+      "label": "quiz",
+      "type": "Library",
+      "file": "client/src/lib/quiz.js",
+      "exports": [
+        "SKILLS",
+        "QUESTION_COUNT",
+        "WORDS",
+        "shuffle",
+        "splitWord",
+        "pickSurahs",
+        "buildQuiz",
+        "summarise"
+      ]
+    },
+    {
+      "id": "client/src/lib/useClip.js",
+      "label": "useClip",
+      "type": "Library",
+      "file": "client/src/lib/useClip.js",
+      "exports": [
+        "useClip"
+      ]
+    },
+    {
+      "id": "client/src/pages/JourneyPage.jsx",
+      "label": "JourneyPage",
+      "type": "Page",
+      "file": "client/src/pages/JourneyPage.jsx",
+      "exports": [
+        "JourneyPage"
       ]
     }
   ],
@@ -838,6 +899,101 @@
     {
       "source": "client/src/pages/SiparahPage.jsx",
       "target": "client/src/lib/pageMeta.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/pages/JourneyPage.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/JourneyQuestion.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/JourneyQuestion.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/JourneyQuestion.jsx",
+      "target": "client/src/lib/audio.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/JourneyQuestion.jsx",
+      "target": "client/src/lib/useClip.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/JourneyResult.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/PlayerContext.jsx",
+      "target": "client/src/lib/audio.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/lib/quiz.js",
+      "target": "client/src/lib/search.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/lib/quiz.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/components/BackLink.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/components/JourneyQuestion.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/components/JourneyResult.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/lib/pageMeta.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/lib/quiz.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/JourneyPage.jsx",
+      "target": "client/src/lib/storage.js",
       "relationship": "IMPORTS"
     }
   ]

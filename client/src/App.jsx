@@ -9,6 +9,7 @@ import { fetchLibrary } from './lib/api.js';
 import { strings } from './lib/strings.js';
 import HidayatPage from './pages/HidayatPage.jsx';
 import Home from './pages/Home.jsx';
+import JourneyPage from './pages/JourneyPage.jsx';
 import SiparahPage from './pages/SiparahPage.jsx';
 import SurahPage from './pages/SurahPage.jsx';
 
@@ -39,6 +40,7 @@ export default function App() {
           <Route path="/surah/:number" element={<SurahPage />} />
           <Route path="/siparah/:number" element={<SiparahPage />} />
           <Route path="/hidayat" element={<HidayatPage />} />
+          <Route path="/journey" element={<JourneyPage />} />
           <Route path="*" element={<SurahPage />} />
         </Routes>
         <Footer />

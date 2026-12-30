@@ -11,12 +11,17 @@ export default function Header() {
         <img src="/icon.svg" alt="" className="size-10" />
         {t.appName}
       </Link>
-      <NavLink
-        to="/hidayat"
-        className={({ isActive }) => `inline-flex min-h-11 items-center font-medium text-cobalt ${isActive ? 'underline underline-offset-8' : ''}`}
-      >
-        {t.hidayat}
-      </NavLink>
+      <nav className="flex gap-4">
+        {Object.entries(t.pages).map(([path, label]) => (
+          <NavLink
+            key={path}
+            to={`/${path}`}
+            className={({ isActive }) => `inline-flex min-h-11 items-center font-medium text-cobalt ${isActive ? 'underline underline-offset-8' : ''}`}
+          >
+            {label}
+          </NavLink>
+        ))}
+      </nav>
       <div className="glaze-white flex rounded-full p-1">
         {Object.entries(LANGUAGES).map(([code, label]) => (
           <button

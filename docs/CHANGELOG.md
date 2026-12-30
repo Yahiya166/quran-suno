@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added My Quran Journey (`/journey`): ten friendly Qaida-style questions on letters, zabar/zer/pesh, spelling, joining and matching recitation to text, ending with a stage and a next step. The result is kept in the browser only.
+- The server now tries a text request once more when the connection fails.
 - Every surah, siparah and Hidayat page now has its own title, description and link preview, readable by search engines and chat apps. Added a sitemap, `robots.txt`, structured data and a preview image.
 - Each surah and siparah now remembers where the listener stopped, and playing it again carries on from that verse. "Start from the beginning" starts over.
 - Added a choice between browsing by surah or by siparah, saved in the browser, and a page for each siparah.

@@ -1,5 +1,6 @@
-import { Pause, Play, Search } from 'lucide-react';
+import { Pause, Play, Search, Sprout } from 'lucide-react';
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router';
 import ListenOptions from '../components/ListenOptions.jsx';
 import SiparahCard from '../components/SiparahCard.jsx';
 import SurahCard from '../components/SurahCard.jsx';
@@ -7,6 +8,7 @@ import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
 import { usePageMeta } from '../lib/pageMeta.js';
 import { siparahAt } from '../lib/places.js';
+import { QUESTION_COUNT } from '../lib/quiz.js';
 import { searchSurahs } from '../lib/search.js';
 
 const PICKS = [1, 112, 93, 12, 19, 55];
@@ -45,6 +47,17 @@ export default function Home() {
 
       <section className="mt-8">
         <ListenOptions />
+      </section>
+
+      <section className="mt-14 flex flex-wrap items-center gap-6 rounded-[2rem] bg-turquoise-pale p-6 sm:p-8">
+        <Sprout className="size-14 shrink-0 text-cobalt" strokeWidth={1.5} aria-hidden="true" />
+        <div className="min-w-60 flex-1">
+          <h2 className={`text-2xl font-semibold ${headingFont}`}>{t.journey.invite}</h2>
+          <p className="mt-1 leading-relaxed text-slate">{t.journey.inviteDetail(QUESTION_COUNT)}</p>
+        </div>
+        <Link to="/journey" className="glaze inline-flex min-h-14 items-center rounded-full px-7 text-lg font-semibold text-white">
+          {t.journey.start}
+        </Link>
       </section>
 
       <section className="mt-14">
