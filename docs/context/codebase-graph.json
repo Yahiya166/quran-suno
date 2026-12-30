@@ -1,7 +1,7 @@
 {
   "metadata": {
     "projectName": "Suno Quran",
-    "generatedAt": "2026-12-30T11:04:05.213Z",
+    "generatedAt": "2026-12-30T11:24:25.461Z",
     "totalNodes": 27,
     "totalEdges": 47,
     "nodeTypes": [
@@ -186,9 +186,7 @@
       "label": "app",
       "type": "Server",
       "file": "server/src/app.js",
-      "exports": [
-        "app"
-      ]
+      "exports": []
     },
     {
       "id": "server/src/config.js",

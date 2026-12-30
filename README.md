@@ -20,6 +20,12 @@ To use another database or port, copy `server/.env.example` to `server/.env`.
 Production: `npm run build && npm start`, then open http://localhost:5000.
 Tests: `npm test`.
 
+## Deploy on Vercel
+
+`vercel.json` deploys two services on one domain: `client` for pages and `server` for `/api`.
+Set `MONGODB_URI` in the Vercel project settings to a hosted MongoDB. Without it, text is fetched from the API and kept in memory only.
+To try both services locally: `npx vercel dev --local`.
+
 ## Where things are
 
 - `server/src/config.js`: reciters, translations and data sources

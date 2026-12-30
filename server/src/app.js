@@ -3,10 +3,18 @@ import { fileURLToPath } from 'node:url';
 import compression from 'compression';
 import express from 'express';
 import mongoose from 'mongoose';
-import { LISTEN_OPTIONS } from './config.js';
+import { LISTEN_OPTIONS, MONGODB_URI } from './config.js';
 import { getSurah, getTranslation, surahs } from './quran.js';
 
-export const app = express();
+mongoose
+  .connect(MONGODB_URI, { serverSelectionTimeoutMS: 5000 })
+  .then(() => console.log('MongoDB connected'))
+  .catch((err) => console.warn(`MongoDB unavailable, using memory only: ${err.message}`));
+
+// Vercel runs this default export directly; index.js starts it everywhere else.
+const app = express();
+export default app;
+
 app.disable('x-powered-by');
 app.use(compression());
 
