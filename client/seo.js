@@ -21,6 +21,7 @@ export function listPages() {
   return [
     { path: '/', ...t.meta.home },
     { path: '/hidayat', ...t.meta.hidayat },
+    { path: '/journey', ...t.meta.journey },
     ...surahs.map((s) => ({ path: `/surah/${s.number}`, ...t.meta.surah(s, plainArabic(s.arabicName)) })),
     ...siparahs.map(({ number }) => ({ path: `/siparah/${number}`, ...t.meta.siparah(number) })),
   ];

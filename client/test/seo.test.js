@@ -8,7 +8,7 @@ const pages = listPages();
 const site = 'https://example.com';
 
 test('every page has its own address, title and description', () => {
-  assert.equal(pages.length, 2 + 114 + 30);
+  assert.equal(pages.length, 3 + 114 + 30);
   for (const key of ['path', 'title', 'description']) assert.equal(new Set(pages.map((p) => p[key])).size, pages.length, key);
 });
 

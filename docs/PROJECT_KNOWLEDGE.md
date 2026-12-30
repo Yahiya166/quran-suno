@@ -20,6 +20,22 @@ Suno Quran lets people listen to the Quran in Arabic, with or without a spoken t
 - **Siparah division**: Pakistan and India (default) or Saudi Arabia
 - **Translation language**: Urdu by default; see below
 
+## My Quran Journey
+
+Shows listeners how well they can read the Quran, and so how much learning would help, without making anyone feel judged. It follows the order of a Qaida: letters, marks (zabar, zer, pesh), spelling (hijje), joining, and matching recitation to text. It is not about memorising or meaning.
+
+- Words come from siparah 30 exactly as written there. Wrong options are other real words, never altered ones.
+- It cannot judge pronunciation, and says so.
+
+Keep the tone kind:
+
+- Never use the words test, fail, wrong or score, and never mark a choice in red.
+- "I don't know yet" is always offered, and answered kindly.
+- Every stage says something true and encouraging, and leads to a next step.
+- Say that it does not measure faith.
+
+The stages are seed (0 to 3 right of 10), sapling (4 to 7), tree (8 or 9) and fruit (10).
+
 ## Translations
 
 | Language | Text | Recording |

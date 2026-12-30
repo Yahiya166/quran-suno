@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchSurah } from '../lib/api.js';
+import { audioUrl } from '../lib/audio.js';
 import { savedInSiparah, siparahAt, siparahStart } from '../lib/places.js';
 import { load, save } from '../lib/storage.js';
 import { useSettings } from './SettingsContext.jsx';
@@ -42,7 +43,7 @@ export function PlayerProvider({ children }) {
   const urlFor = useCallback(({ surah, index, part }) => {
     const { library, translation, reciter } = settingsRef.current;
     const voice = part === 'ar' ? library.reciters.find((r) => r.id === reciter) : library.translations[translation];
-    return `${library.audioBase}/${voice.bitrate}/${voice.id}/${surah.ayahs[index].number}.mp3`;
+    return audioUrl(library, voice, surah.ayahs[index].number);
   }, []);
 
   // The same track moved to the start of another ayah, which can be in another siparah.
@@ -147,6 +148,8 @@ export function PlayerProvider({ children }) {
 
   const step = useCallback((by) => seekTo(trackRef.current.index + by), [seekTo]);
 
+  const pause = useCallback(() => audio.pause(), [audio]);
+
   const toggle = useCallback(() => {
     if (audio.ended) goTo(moveTo(trackRef.current, trackRef.current.index));
     else if (audio.paused) start();
@@ -229,16 +232,16 @@ export function PlayerProvider({ children }) {
       artist: settings.t.verseOf(track.surah.ayahs[track.index].n, track.surah.ayahCount),
       album: settings.t.appName,
     });
-    const actions = { play: start, pause: () => audio.pause(), previoustrack: () => step(-1), nexttrack: () => step(1) };
+    const actions = { play: start, pause, previoustrack: () => step(-1), nexttrack: () => step(1) };
     for (const [name, fn] of Object.entries(actions)) navigator.mediaSession.setActionHandler(name, fn);
-  }, [track, settings.t, surahName, audio, start, step]);
+  }, [track, settings.t, surahName, pause, start, step]);
 
   const value = useMemo(
     () => ({
       track, playing, buffering, error, lastHeard, progress,
-      playFrom, playSurah, playSiparah, seekTo, step, toggle, retry,
+      playFrom, playSurah, playSiparah, seekTo, step, toggle, pause, retry,
     }),
-    [track, playing, buffering, error, lastHeard, progress, playFrom, playSurah, playSiparah, seekTo, step, toggle, retry],
+    [track, playing, buffering, error, lastHeard, progress, playFrom, playSurah, playSiparah, seekTo, step, toggle, pause, retry],
   );
   return <PlayerContext value={value}>{children}</PlayerContext>;
 }
