@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+- Each surah and siparah now remembers where the listener stopped, and playing it again carries on from that verse. "Start from the beginning" starts over.
+- Added a choice between browsing by surah or by siparah, saved in the browser, and a page for each siparah.
+- Added a choice of siparah division: Pakistan and India (default) or Saudi Arabia.
+- Added Hidayat (`/hidayat`): plays one verse of guidance, chosen at random, with its translation.
+- `/api/library` now includes `siparahs` (by country) and `hidayat`.
+- The server spaces out its requests to the text API, which refuses more than 12 a second.
+- The translation is now Urdu by default, instead of following the app language.
 - Added a translation language choice, separate from the app language: Urdu, English, French, Turkish, Persian, Russian, Chinese and Uzbek.
 - Translations are now loaded from `/api/surahs/:number/translations/:code`; `/api/surahs/:number` no longer includes `en` and `ur`.
 - Rewrote the project rules and documentation for Suno Quran; they previously described another project.

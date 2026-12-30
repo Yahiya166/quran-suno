@@ -8,7 +8,7 @@ How to work on Suno Quran. Read [RULES.md](RULES.md) first, then [ARCHITECTURE.m
 - **Client**: React 19, React Router, Tailwind CSS 4, Vite.
 - **Tests**: Node's built-in runner (`node --test`).
 - **Playback** is in `PlayerContext.jsx`. Audio events outlive renders, so they read settings from `settingsRef`, not from render-time values.
-- **App language and translation language are separate settings.** The translation follows the app language until the listener picks one.
+- **App language and translation language are separate settings.** The translation is Urdu until the listener picks another, whatever the app language is.
 
 ## Commands
 

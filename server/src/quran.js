@@ -3,13 +3,31 @@ import mongoose from 'mongoose';
 import { ARABIC_TEXT, LISTEN_OPTIONS, TEXT_API } from './config.js';
 import { SurahText } from './SurahText.js';
 
-export const surahs = JSON.parse(readFileSync(new URL('../data/surahs.json', import.meta.url)));
+const readData = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url)));
+export const surahs = readData('surahs.json');
+export const siparahs = readData('siparahs.json');
+export const hidayat = readData('hidayat.json');
 
 const cache = new Map();
 const dbReady = () => mongoose.connection.readyState === 1;
 
-export async function fetchUpstream(path) {
+// The API refuses more than 12 requests a second, and one siparah can need over 70.
+const REQUEST_GAP_MS = 125;
+let nextRequestAt = 0;
+function waitForTurn() {
+  const now = Date.now();
+  const startAt = Math.max(now, nextRequestAt);
+  nextRequestAt = startAt + REQUEST_GAP_MS;
+  return new Promise((resolve) => setTimeout(resolve, startAt - now));
+}
+
+export async function fetchUpstream(path, canRetry = true) {
+  await waitForTurn();
   const res = await fetch(`${TEXT_API}${path}`, { signal: AbortSignal.timeout(60_000) });
+  if (res.status === 429 && canRetry) {
+    await new Promise((resolve) => setTimeout(resolve, 1000));
+    return fetchUpstream(path, false);
+  }
   if (!res.ok) throw new Error(`Quran text API answered ${res.status} for ${path}`);
   return (await res.json()).data;
 }
@@ -26,14 +44,20 @@ export async function saveText(surah, edition, rawAyahs) {
 }
 
 // Memory first, then MongoDB, then the public API (saving the result for next time).
-async function getText(surah, edition) {
-  const key = `${surah}:${edition}`;
-  if (cache.has(key)) return cache.get(key);
+async function loadText(surah, edition) {
   const stored = dbReady() ? await SurahText.findOne({ surah, edition }).lean() : null;
-  const ayahs =
-    stored?.ayahs ?? (await saveText(surah, edition, (await fetchUpstream(`/surah/${surah}/${edition}`)).ayahs));
-  cache.set(key, ayahs);
-  return ayahs;
+  return stored?.ayahs ?? saveText(surah, edition, (await fetchUpstream(`/surah/${surah}/${edition}`)).ayahs);
+}
+
+// Requests for the same text share one lookup; a failed one can be tried again.
+function getText(surah, edition) {
+  const key = `${surah}:${edition}`;
+  if (!cache.has(key)) {
+    const text = loadText(surah, edition);
+    text.catch(() => cache.delete(key));
+    cache.set(key, text);
+  }
+  return cache.get(key);
 }
 
 const bareLetters = (s) => s.normalize('NFD').replace(/[^\u0621-\u064A\u0671]/g, '').replace(/ٱ/g, 'ا');

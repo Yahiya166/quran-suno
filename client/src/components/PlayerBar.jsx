@@ -11,6 +11,7 @@ export default function PlayerBar() {
   const total = track?.surah.ayahs.length ?? 0;
   const label = track && t.verseOf(track.surah.ayahs[track.index].n, track.surah.ayahCount);
   const PlayIcon = playing ? (buffering ? LoaderCircle : Pause) : Play;
+  const single = Boolean(track?.hidayat); // One verse: nothing to skip or seek to.
   const round = 'grid place-items-center rounded-full transition active:scale-95';
 
   return (
@@ -27,24 +28,24 @@ export default function PlayerBar() {
         {track && (
           <>
             <div className="flex items-center justify-between gap-3">
-              <Link to={`/surah/${track.surah.number}`} className="min-w-0 py-1">
+              <Link to={track.siparah ? `/siparah/${track.siparah}` : `/surah/${track.surah.number}`} className="min-w-0 py-1">
                 <span className="block truncate font-semibold">{surahName(track.surah)}</span>
                 <span className="block text-sm text-white/80">{label}</span>
               </Link>
               {/* Media controls keep the same left-to-right order in every language. */}
               <div dir="ltr" className="flex items-center gap-1 sm:gap-2">
-                <button aria-label={t.previous} onClick={() => step(-1)} disabled={track.index === 0} className={`${round} size-12 hover:bg-white/15 disabled:opacity-40`}>
+                <button aria-label={t.previous} onClick={() => step(-1)} disabled={single || track.index === 0} className={`${round} size-12 hover:bg-white/15 disabled:opacity-40`}>
                   <SkipBack className="size-6" />
                 </button>
                 <button aria-label={playing ? t.pause : t.play} onClick={error ? retry : toggle} className={`${round} glaze-white size-16 text-cobalt-deep`}>
                   <PlayIcon className={`size-7 ${playing && buffering ? 'animate-spin' : 'fill-current'}`} />
                 </button>
-                <button aria-label={t.next} onClick={() => step(1)} disabled={track.index === total - 1} className={`${round} size-12 hover:bg-white/15 disabled:opacity-40`}>
+                <button aria-label={t.next} onClick={() => step(1)} disabled={single || track.index === total - 1} className={`${round} size-12 hover:bg-white/15 disabled:opacity-40`}>
                   <SkipForward className="size-6" />
                 </button>
               </div>
             </div>
-            <input
+            {!single && <input
               dir="ltr"
               type="range"
               min={0}
@@ -54,7 +55,7 @@ export default function PlayerBar() {
               aria-label={t.position}
               aria-valuetext={label}
               className="mt-2 block h-6 w-full cursor-pointer accent-turquoise"
-            />
+            />}
           </>
         )}
       </div>

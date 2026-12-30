@@ -11,6 +11,8 @@ All endpoints are `GET` and return JSON. In development the server runs at `http
 Everything needed to start the app:
 
 - `surahs`: `number`, `arabicName`, `name`, `meaning`, `ayahCount`, `revelation`
+- `siparahs`: keyed by country (`pakistan`, `saudi`), each a list of `number`, and the `surah` and `ayah` where it starts
+- `hidayat`: verses of guidance, each a `surah` and `ayah`
 - `audioBase`: start of every audio address
 - `reciters`: `id`, `bitrate`, `name`, `nameUr`
 - `translations`: keyed by language code, each with `label`, `id`, `bitrate`, `text`, `by` and sometimes `voice`

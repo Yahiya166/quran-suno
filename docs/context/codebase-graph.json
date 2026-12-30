@@ -2,8 +2,8 @@
   "metadata": {
     "projectName": "Suno Quran",
     "generatedAt": "2026-12-30T11:24:25.461Z",
-    "totalNodes": 27,
-    "totalEdges": 47,
+    "totalNodes": 36,
+    "totalEdges": 87,
     "nodeTypes": [
       "App",
       "Component",
@@ -173,6 +173,93 @@
       ]
     },
     {
+      "id": "client/src/components/BackLink.jsx",
+      "label": "BackLink",
+      "type": "Component",
+      "file": "client/src/components/BackLink.jsx",
+      "exports": [
+        "BackLink"
+      ]
+    },
+    {
+      "id": "client/src/components/ListenCard.jsx",
+      "label": "ListenCard",
+      "type": "Component",
+      "file": "client/src/components/ListenCard.jsx",
+      "exports": [
+        "ListenCard"
+      ]
+    },
+    {
+      "id": "client/src/components/ListenHero.jsx",
+      "label": "ListenHero",
+      "type": "Component",
+      "file": "client/src/components/ListenHero.jsx",
+      "exports": [
+        "ListenHero"
+      ]
+    },
+    {
+      "id": "client/src/components/SiparahCard.jsx",
+      "label": "SiparahCard",
+      "type": "Component",
+      "file": "client/src/components/SiparahCard.jsx",
+      "exports": [
+        "SiparahCard"
+      ]
+    },
+    {
+      "id": "client/src/components/Verses.jsx",
+      "label": "Verses",
+      "type": "Component",
+      "file": "client/src/components/Verses.jsx",
+      "exports": [
+        "Verses"
+      ]
+    },
+    {
+      "id": "client/src/lib/places.js",
+      "label": "places",
+      "type": "Library",
+      "file": "client/src/lib/places.js",
+      "exports": [
+        "verseAt",
+        "indexOf",
+        "siparahStart",
+        "savedInSiparah",
+        "siparahAt",
+        "siparahSections",
+        "pickAnother"
+      ]
+    },
+    {
+      "id": "client/src/lib/scripts.js",
+      "label": "scripts",
+      "type": "Library",
+      "file": "client/src/lib/scripts.js",
+      "exports": [
+        "scriptOf"
+      ]
+    },
+    {
+      "id": "client/src/pages/HidayatPage.jsx",
+      "label": "HidayatPage",
+      "type": "Page",
+      "file": "client/src/pages/HidayatPage.jsx",
+      "exports": [
+        "HidayatPage"
+      ]
+    },
+    {
+      "id": "client/src/pages/SiparahPage.jsx",
+      "label": "SiparahPage",
+      "type": "Page",
+      "file": "client/src/pages/SiparahPage.jsx",
+      "exports": [
+        "SiparahPage"
+      ]
+    },
+    {
       "id": "server/src/SurahText.js",
       "label": "SurahText",
       "type": "Model",
@@ -215,6 +302,8 @@
       "file": "server/src/quran.js",
       "exports": [
         "surahs",
+        "siparahs",
+        "hidayat",
         "fetchUpstream",
         "saveText",
         "splitBismillah",
@@ -335,11 +424,6 @@
       "relationship": "IMPORTS"
     },
     {
-      "source": "client/src/components/SurahCard.jsx",
-      "target": "client/src/components/Star.jsx",
-      "relationship": "IMPORTS"
-    },
-    {
       "source": "client/src/context/PlayerContext.jsx",
       "target": "client/src/lib/api.js",
       "relationship": "IMPORTS"
@@ -411,11 +495,6 @@
     },
     {
       "source": "client/src/pages/SurahPage.jsx",
-      "target": "client/src/components/Star.jsx",
-      "relationship": "IMPORTS"
-    },
-    {
-      "source": "client/src/pages/SurahPage.jsx",
       "target": "client/src/components/Status.jsx",
       "relationship": "IMPORTS"
     },
@@ -427,11 +506,6 @@
     {
       "source": "client/src/pages/SurahPage.jsx",
       "target": "client/src/context/SettingsContext.jsx",
-      "relationship": "IMPORTS"
-    },
-    {
-      "source": "client/src/pages/SurahPage.jsx",
-      "target": "client/src/lib/api.js",
       "relationship": "IMPORTS"
     },
     {
@@ -493,6 +567,221 @@
       "source": "server/src/app.js",
       "target": "GET /api/surahs/:number/translations/:code",
       "relationship": "SERVES"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/pages/HidayatPage.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/pages/SiparahPage.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/BackLink.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenCard.jsx",
+      "target": "client/src/components/Star.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenCard.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenCard.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenHero.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenHero.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SiparahCard.jsx",
+      "target": "client/src/components/ListenCard.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SiparahCard.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SiparahCard.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SiparahCard.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SurahCard.jsx",
+      "target": "client/src/components/ListenCard.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SurahCard.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/components/Star.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Verses.jsx",
+      "target": "client/src/lib/scripts.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/PlayerContext.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/SettingsContext.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/components/BackLink.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/lib/scripts.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/components/SiparahCard.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/components/BackLink.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/components/ListenHero.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/components/ListenOptions.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/components/Verses.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/BackLink.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/ListenHero.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/Verses.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
     }
   ]
 }

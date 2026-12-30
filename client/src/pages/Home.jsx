@@ -1,27 +1,31 @@
 import { Pause, Play, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import ListenOptions from '../components/ListenOptions.jsx';
+import SiparahCard from '../components/SiparahCard.jsx';
 import SurahCard from '../components/SurahCard.jsx';
 import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { siparahAt } from '../lib/places.js';
 import { searchSurahs } from '../lib/search.js';
 
 const PICKS = [1, 112, 93, 12, 19, 55];
 
 export default function Home() {
-  const { t, library, headingFont, surahName } = useSettings();
-  const { track, playing, lastHeard, toggle, playSurah } = usePlayer();
+  const { t, library, list, country, siparahs, headingFont, placeName, update } = useSettings();
+  const { track, playing, lastHeard, toggle, playFrom, playSurah } = usePlayer();
   const [query, setQuery] = useState('');
   const results = useMemo(() => searchSurahs(library.surahs, query), [library, query]);
 
-  const resume = lastHeard && library.surahs[lastHeard.surah - 1];
+  // A hidayat is a single verse, so this button goes back to what was playing before it.
+  const current = track && !track.hidayat;
   const onMainButton = () => {
-    if (track) toggle();
-    else if (resume) playSurah(resume.number, lastHeard.index);
+    if (current) toggle();
+    else if (lastHeard) playFrom(lastHeard);
     else playSurah(1);
   };
-  const mainLabel = playing ? t.pause : resume ? `${t.continueWith}: ${surahName(resume)}` : t.startListening;
-  const MainIcon = playing ? Pause : Play;
+  const resumeAt = lastHeard && [...(lastHeard.siparah ? [t.siparah(siparahAt(siparahs, lastHeard))] : []), ...placeName(lastHeard)];
+  const mainLabel = current && playing ? t.pause : resumeAt ? t.continueFrom(resumeAt) : t.startListening;
+  const MainIcon = current && playing ? Pause : Play;
 
   return (
     <main className="mx-auto max-w-5xl px-4">
@@ -32,7 +36,7 @@ export default function Home() {
           onClick={onMainButton}
           className="glaze-white mt-8 inline-flex min-h-16 items-center gap-3 rounded-full px-8 text-lg font-semibold text-cobalt-deep transition active:scale-[0.98]"
         >
-          <MainIcon className="size-6 fill-current" />
+          <MainIcon className="size-6 shrink-0 fill-current" />
           {mainLabel}
         </button>
       </section>
@@ -51,27 +55,65 @@ export default function Home() {
       </section>
 
       <section className="mt-14">
-        <h2 className={`text-2xl font-semibold ${headingFont}`}>{t.allSurahs}</h2>
-        <p className="mt-1 text-slate">{t.surahHint}</p>
-        <label className="glaze-white mt-4 flex min-h-14 items-center gap-3 rounded-2xl px-4 focus-within:ring-2 focus-within:ring-turquoise">
-          <Search className="size-5 text-slate" aria-hidden="true" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={t.search}
-            aria-label={t.search}
-            className="min-w-0 flex-1 bg-transparent py-3 outline-none placeholder:text-slate"
-          />
-        </label>
-        {results.length ? (
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {results.map((s) => (
-              <SurahCard key={s.number} surah={s} />
-            ))}
-          </ul>
+        <div role="group" aria-label={t.browseBy} className="glaze-white inline-flex rounded-full p-1">
+          {Object.entries(t.lists).map(([key, label]) => (
+            <button
+              key={key}
+              aria-pressed={list === key}
+              onClick={() => update({ list: key })}
+              className={`min-h-11 rounded-full px-6 font-medium transition ${list === key ? 'glaze text-white' : 'text-slate hover:text-ink'}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <h2 className={`mt-6 text-2xl font-semibold ${headingFont}`}>{list === 'siparah' ? t.allSiparahs : t.allSurahs}</h2>
+        <p className="mt-1 text-slate">{list === 'siparah' ? t.siparahHint : t.surahHint}</p>
+        {list === 'siparah' ? (
+          <>
+            <label className="mt-4 flex flex-wrap items-center gap-3">
+              <span className="font-medium">{t.siparahsAsIn}</span>
+              <select
+                value={country}
+                onChange={(e) => update({ country: e.target.value })}
+                className="glaze-white min-h-12 rounded-xl px-4"
+              >
+                {Object.keys(library.siparahs).map((key) => (
+                  <option key={key} value={key}>
+                    {t.countries[key]}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {siparahs.map(({ number }) => (
+                <SiparahCard key={number} number={number} />
+              ))}
+            </ul>
+          </>
         ) : (
-          <p role="status" className="py-12 text-center text-slate">{t.noResults}</p>
+          <>
+            <label className="glaze-white mt-4 flex min-h-14 items-center gap-3 rounded-2xl px-4 focus-within:ring-2 focus-within:ring-turquoise">
+              <Search className="size-5 text-slate" aria-hidden="true" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder={t.search}
+                aria-label={t.search}
+                className="min-w-0 flex-1 bg-transparent py-3 outline-none placeholder:text-slate"
+              />
+            </label>
+            {results.length ? (
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {results.map((s) => (
+                  <SurahCard key={s.number} surah={s} />
+                ))}
+              </ul>
+            ) : (
+              <p role="status" className="py-12 text-center text-slate">{t.noResults}</p>
+            )}
+          </>
         )}
       </section>
     </main>

@@ -4,7 +4,7 @@ import compression from 'compression';
 import express from 'express';
 import mongoose from 'mongoose';
 import { LISTEN_OPTIONS, MONGODB_URI } from './config.js';
-import { getSurah, getTranslation, surahs } from './quran.js';
+import { getSurah, getTranslation, hidayat, siparahs, surahs } from './quran.js';
 
 mongoose
   .connect(MONGODB_URI, { serverSelectionTimeoutMS: 5000 })
@@ -23,7 +23,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.get('/api/library', (_req, res) => {
-  res.json({ surahs, ...LISTEN_OPTIONS });
+  res.json({ surahs, siparahs, hidayat, ...LISTEN_OPTIONS });
 });
 
 app.param('number', (req, res, next, value) => {
