@@ -7,6 +7,7 @@ const readData = (file) => JSON.parse(readFileSync(new URL(`../data/${file}`, im
 export const surahs = readData('surahs.json');
 export const siparahs = readData('siparahs.json');
 export const hidayat = readData('hidayat.json');
+export const practice = readData('practice.json');
 
 const cache = new Map();
 const dbReady = () => mongoose.connection.readyState === 1;

@@ -24,6 +24,7 @@ flowchart LR
 | `data/surahs.json` | Names, meanings and ayah counts of the 114 surahs |
 | `data/siparahs.json` | Where each of the 30 siparahs starts, by country |
 | `data/hidayat.json` | The verses Hidayat picks from |
+| `data/practice.json` | Words My Quran Journey asks about, by reading rule |
 
 Text is looked up in memory, then MongoDB, then the public API. Text fetched from the API is saved for next time. Without MongoDB it is kept in memory only. The API refuses more than 12 requests a second, so requests to it are spaced out and a refused or failed one is tried once more.
 
@@ -46,8 +47,8 @@ The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it 
 - **Translations** load separately from the Arabic, so changing language keeps the page in place.
 - **What is playing**: a track belongs to a surah, a siparah (`siparah` is set) or Hidayat (`hidayat` is set). Playback in a siparah runs on into the next siparah. A hidayat always plays Arabic then translation, then stops, and does not change any saved place.
 - **Saved places**: surahs and siparahs each keep their own, so listening to one does not move the other. A place is removed when its surah or siparah finishes.
-- **My Quran Journey**: `src/lib/quiz.js` makes ten Qaida-style questions, two rounds of five skills. Only the listening questions need surah text and audio. They play with `useClip`, not the main player, whose bar would give the answer away.
-- **Saved in the browser** (`localStorage`): `settings`, `journey` (last result), `lastHeard` (for the main button) and `progress` (the place in each surah and siparah).
+- **My Quran Journey**: `src/lib/quiz.js` makes the questions: three levels, each with five skills asked twice. Words come from `practice` in the library; only the listening questions load surah text. Audio plays with `useClip`, not the main player, whose bar would give the answer away.
+- **Saved in the browser** (`localStorage`): `settings`, `journey` (best score of each level), `lastHeard` (for the main button) and `progress` (the place in each surah and siparah).
 
 ## Search engines and link previews
 
