@@ -7,7 +7,9 @@ import Status from '../components/Status.jsx';
 import Verses from '../components/Verses.jsx';
 import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { usePageMeta } from '../lib/pageMeta.js';
 import { verseAt } from '../lib/places.js';
+import { plainArabic } from '../lib/search.js';
 
 export default function SurahPage() {
   const number = Number(useParams().number);
@@ -16,6 +18,8 @@ export default function SurahPage() {
   const navigate = useNavigate();
   const info = library.surahs[number - 1];
   const saved = progress[`surah:${number}`];
+
+  usePageMeta(info && t.meta.surah(info, plainArabic(info.arabicName)));
 
   useEffect(() => {
     window.scrollTo(0, 0);

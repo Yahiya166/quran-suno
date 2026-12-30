@@ -2,8 +2,8 @@
   "metadata": {
     "projectName": "Suno Quran",
     "generatedAt": "2026-12-30T11:24:25.461Z",
-    "totalNodes": 36,
-    "totalEdges": 87,
+    "totalNodes": 38,
+    "totalEdges": 94,
     "nodeTypes": [
       "App",
       "Component",
@@ -345,6 +345,28 @@
       "type": "Endpoint",
       "file": "server/src/app.js",
       "exports": []
+    },
+    {
+      "id": "client/seo.js",
+      "label": "seo",
+      "type": "Library",
+      "file": "client/seo.js",
+      "exports": [
+        "siteUrl",
+        "listPages",
+        "renderPage",
+        "renderSitemap",
+        "seo"
+      ]
+    },
+    {
+      "id": "client/src/lib/pageMeta.js",
+      "label": "pageMeta",
+      "type": "Library",
+      "file": "client/src/lib/pageMeta.js",
+      "exports": [
+        "usePageMeta"
+      ]
     }
   ],
   "edges": [
@@ -781,6 +803,41 @@
     {
       "source": "client/src/pages/Home.jsx",
       "target": "client/src/lib/places.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/seo.js",
+      "target": "client/src/lib/search.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/seo.js",
+      "target": "client/src/lib/strings.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/lib/search.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/lib/pageMeta.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/HidayatPage.jsx",
+      "target": "client/src/lib/pageMeta.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/lib/pageMeta.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SiparahPage.jsx",
+      "target": "client/src/lib/pageMeta.js",
       "relationship": "IMPORTS"
     }
   ]

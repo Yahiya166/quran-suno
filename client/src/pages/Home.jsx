@@ -5,6 +5,7 @@ import SiparahCard from '../components/SiparahCard.jsx';
 import SurahCard from '../components/SurahCard.jsx';
 import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { usePageMeta } from '../lib/pageMeta.js';
 import { siparahAt } from '../lib/places.js';
 import { searchSurahs } from '../lib/search.js';
 
@@ -13,6 +14,7 @@ const PICKS = [1, 112, 93, 12, 19, 55];
 export default function Home() {
   const { t, library, list, country, siparahs, headingFont, placeName, update } = useSettings();
   const { track, playing, lastHeard, toggle, playFrom, playSurah } = usePlayer();
+  usePageMeta(t.meta.home);
   const [query, setQuery] = useState('');
   const results = useMemo(() => searchSurahs(library.surahs, query), [library, query]);
 

@@ -33,6 +33,7 @@ The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it 
 
 | File | Role |
 | :--- | :--- |
+| `seo.js` | Build step: page titles, descriptions, link previews, sitemap, `robots.txt` |
 | `src/App.jsx` | Loads the library, then sets up providers and routes |
 | `src/context/SettingsContext.jsx` | App language, listening mode, translation, reciter, surah or siparah list, siparah division |
 | `src/context/PlayerContext.jsx` | Playback, saved places, preloading and lock screen controls |
@@ -46,6 +47,10 @@ The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it 
 - **What is playing**: a track belongs to a surah, a siparah (`siparah` is set) or Hidayat (`hidayat` is set). Playback in a siparah runs on into the next siparah. A hidayat always plays Arabic then translation, then stops, and does not change any saved place.
 - **Saved places**: surahs and siparahs each keep their own, so listening to one does not move the other. A place is removed when its surah or siparah finishes.
 - **Saved in the browser** (`localStorage`): `settings`, `lastHeard` (for the main button) and `progress` (the place in each surah and siparah).
+
+## Search engines and link previews
+
+The build writes one HTML file per page (home, Hidayat, 114 surahs, 30 siparahs), each with its own head tags, because chat apps and some crawlers do not run JavaScript. The wording is `meta` in `src/lib/strings.js`; `usePageMeta` applies it again as the listener moves between pages. Full addresses come from `SITE_URL`, or Vercel's production domain. Without either, the build warns and leaves out the sitemap, canonical links and preview image.
 
 ## Development and production
 
