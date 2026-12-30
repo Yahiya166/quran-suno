@@ -7,7 +7,9 @@ import { PlayerProvider } from './context/PlayerContext.jsx';
 import { SettingsProvider, useSettings } from './context/SettingsContext.jsx';
 import { fetchLibrary } from './lib/api.js';
 import { strings } from './lib/strings.js';
+import HidayatPage from './pages/HidayatPage.jsx';
 import Home from './pages/Home.jsx';
+import SiparahPage from './pages/SiparahPage.jsx';
 import SurahPage from './pages/SurahPage.jsx';
 
 function Footer() {
@@ -35,6 +37,8 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/surah/:number" element={<SurahPage />} />
+          <Route path="/siparah/:number" element={<SiparahPage />} />
+          <Route path="/hidayat" element={<HidayatPage />} />
           <Route path="*" element={<SurahPage />} />
         </Routes>
         <Footer />

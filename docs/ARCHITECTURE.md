@@ -22,8 +22,10 @@ flowchart LR
 | `src/SurahText.js` | MongoDB model: one document per surah per edition |
 | `src/seed.js` | Downloads every edition into MongoDB |
 | `data/surahs.json` | Names, meanings and ayah counts of the 114 surahs |
+| `data/siparahs.json` | Where each of the 30 siparahs starts, by country |
+| `data/hidayat.json` | The verses Hidayat picks from |
 
-Text is looked up in memory, then MongoDB, then the public API. Text fetched from the API is saved for next time. Without MongoDB it is kept in memory only.
+Text is looked up in memory, then MongoDB, then the public API. Text fetched from the API is saved for next time. Without MongoDB it is kept in memory only. The API refuses more than 12 requests a second, so requests to it are spaced out and a refused one is tried once more.
 
 The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it into an entry with `n: 0`, except in Al-Fatiha (where it is ayah 1) and At-Tawba (which has none).
 
@@ -32,16 +34,18 @@ The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it 
 | File | Role |
 | :--- | :--- |
 | `src/App.jsx` | Loads the library, then sets up providers and routes |
-| `src/context/SettingsContext.jsx` | App language, listening mode, translation, reciter |
-| `src/context/PlayerContext.jsx` | Playback, preloading and lock screen controls |
-| `src/pages/` | Home and surah pages |
-| `src/components/` | Header, player bar, listening options, cards |
-| `src/lib/` | API calls, surah search, local storage, wording |
+| `src/context/SettingsContext.jsx` | App language, listening mode, translation, reciter, surah or siparah list, siparah division |
+| `src/context/PlayerContext.jsx` | Playback, saved places, preloading and lock screen controls |
+| `src/pages/` | Home, surah, siparah and Hidayat pages |
+| `src/components/` | Header, player bar, listening options, cards, verses |
+| `src/lib/` | API calls, surah search, siparah and verse positions, local storage, wording |
 
 - **Playback**: each ayah plays its Arabic, its translation, or both, depending on the mode. The next file is preloaded, and playback runs on into the next surah.
 - **Audio address**: `{audioBase}/{bitrate}/{recording id}/{global ayah number}.mp3`
 - **Translations** load separately from the Arabic, so changing language keeps the page in place.
-- **Saved in the browser** (`localStorage`): `settings` and `lastHeard`.
+- **What is playing**: a track belongs to a surah, a siparah (`siparah` is set) or Hidayat (`hidayat` is set). Playback in a siparah runs on into the next siparah. A hidayat always plays Arabic then translation, then stops, and does not change any saved place.
+- **Saved places**: surahs and siparahs each keep their own, so listening to one does not move the other. A place is removed when its surah or siparah finishes.
+- **Saved in the browser** (`localStorage`): `settings`, `lastHeard` (for the main button) and `progress` (the place in each surah and siparah).
 
 ## Development and production
 

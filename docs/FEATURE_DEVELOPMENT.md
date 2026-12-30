@@ -12,7 +12,7 @@
 1. Find a verse-by-verse recording and its matching text in the [edition list](https://api.alquran.cloud/v1/edition).
 2. Check that the audio exists at your chosen bitrate, for ayahs across the whole Quran (1 to 6236).
 3. Add it to `translations` in `server/src/config.js`: `label`, `id` (recording), `bitrate`, `text` (edition), `by` (translator) and, if known, `voice` (reader).
-4. If the script reads right to left or needs its own font, add it to `SCRIPTS` in `client/src/pages/SurahPage.jsx`.
+4. If the script reads right to left or needs its own font, add it to `SCRIPTS` in `client/src/lib/scripts.js`.
 5. Listen to some verses to confirm the recording matches the text.
 6. Update the table in `PROJECT_KNOWLEDGE.md`.
 
@@ -21,6 +21,10 @@ The language then appears in the menu. Its text is saved on first use, or all at
 ## Add a reciter
 
 Add `id`, `bitrate`, `name` and `nameUr` to `reciters` in `server/src/config.js`, after checking the audio as above.
+
+## Add a hidayat
+
+Add its `surah` and `ayah` to `server/data/hidayat.json`. Choose verses whose translation makes sense without the verses around them, and have the choice confirmed by the project owner.
 
 ## Add or change wording
 

@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import { useSettings } from '../context/SettingsContext.jsx';
 
 const LANGUAGES = { en: 'English', ur: 'اردو' };
@@ -6,11 +6,17 @@ const LANGUAGES = { en: 'English', ur: 'اردو' };
 export default function Header() {
   const { t, lang, update } = useSettings();
   return (
-    <header className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-4">
-      <Link to="/" className="flex items-center gap-3 text-lg font-semibold">
+    <header className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-4">
+      <Link to="/" className="me-auto flex items-center gap-3 text-lg font-semibold">
         <img src="/icon.svg" alt="" className="size-10" />
         {t.appName}
       </Link>
+      <NavLink
+        to="/hidayat"
+        className={({ isActive }) => `inline-flex min-h-11 items-center font-medium text-cobalt ${isActive ? 'underline underline-offset-8' : ''}`}
+      >
+        {t.hidayat}
+      </NavLink>
       <div className="glaze-white flex rounded-full p-1">
         {Object.entries(LANGUAGES).map(([code, label]) => (
           <button

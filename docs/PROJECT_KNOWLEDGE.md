@@ -7,6 +7,8 @@ Suno Quran lets people listen to the Quran in Arabic, with or without a spoken t
 - **Surah**: a chapter of the Quran. There are 114.
 - **Ayah**: a verse. There are 6,236, numbered through the whole Quran for audio files.
 - **Bismillah**: the opening line said before every surah except At-Tawba.
+- **Siparah** (juz): one of 30 parts of roughly equal length. Copies printed in Pakistan and India start seven of them at a different verse from Saudi copies: 4 (3:92, not 3:93), 7 (5:83, not 5:82), 11 (9:94, not 9:93), 14 (15:2, not 15:1), 20 (27:60, not 27:56), 21 (29:45, not 29:46) and 23 (36:22, not 36:28). See [Greentech Apps](https://gtaf.org/support/why-do-the-starting-ayahs-of-some-juz-differ/). The Saudi division is the one Al Quran Cloud gives.
+- **Hidayat**: guidance. Here, a single verse played at random from `server/data/hidayat.json`. The list was chosen by an AI agent from verses that make sense on their own, and still needs review by someone knowledgeable.
 - **Edition**: one version of the text at Al Quran Cloud, such as `en.sahih`.
 
 ## What listeners can choose
@@ -14,7 +16,9 @@ Suno Quran lets people listen to the Quran in Arabic, with or without a spoken t
 - **App language**: English or Urdu
 - **Mode**: Arabic and translation, Arabic only, or translation only
 - **Reciter**: Mishary Alafasy, Abdurrahman As-Sudais, Abdul Basit, Mahmoud Al-Husary or Mohamed Al-Minshawi
-- **Translation language**: see below
+- **List**: by surah or by siparah
+- **Siparah division**: Pakistan and India (default) or Saudi Arabia
+- **Translation language**: Urdu by default; see below
 
 ## Translations
 

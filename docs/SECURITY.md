@@ -9,7 +9,7 @@ The app has no accounts, logins, uploads or payments, and every endpoint is read
 - The `X-Powered-By` header is turned off.
 - `.env` files are ignored by Git.
 - Docker makes MongoDB reachable from the local machine only (`127.0.0.1`).
-- The browser stores only listening settings and the last verse heard.
+- The browser stores only listening settings, the last verse heard, and the place reached in each surah and siparah.
 
 ## Before putting it on the public internet
 
