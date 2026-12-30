@@ -13,6 +13,7 @@ Everything needed to start the app:
 - `surahs`: `number`, `arabicName`, `name`, `meaning`, `ayahCount`, `revelation`
 - `siparahs`: keyed by country (`pakistan`, `saudi`), each a list of `number`, and the `surah` and `ayah` where it starts
 - `hidayat`: verses of guidance, each a `surah` and `ayah`
+- `practice`: words for My Quran Journey, grouped by reading rule, each a `text` and the `verse` (position in the whole Quran) it is from
 - `audioBase`: start of every audio address
 - `reciters`: `id`, `bitrate`, `name`, `nameUr`
 - `translations`: keyed by language code, each with `label`, `id`, `bitrate`, `text`, `by` and sometimes `voice`

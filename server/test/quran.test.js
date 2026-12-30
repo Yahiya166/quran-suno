@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { LISTEN_OPTIONS } from '../src/config.js';
-import { hidayat, siparahs, splitBismillah, surahs } from '../src/quran.js';
+import { hidayat, practice, siparahs, splitBismillah, surahs } from '../src/quran.js';
 
 test('library has 114 surahs and 6236 ayahs', () => {
   assert.equal(surahs.length, 114);
@@ -48,4 +48,11 @@ test('Pakistani and Saudi copies start seven siparahs at different ayahs', () =>
 test('every hidayat is a real ayah, listed once', () => {
   for (const h of hidayat) assert.ok(exists(h), `${h.surah}:${h.ayah}`);
   assert.equal(new Set(hidayat.map((h) => `${h.surah}:${h.ayah}`)).size, hidayat.length);
+});
+
+test('every practice word has the number of the ayah it is from', () => {
+  const words = (value) => (value.text ? [value] : Object.values(value).flatMap(words));
+  const all = words(practice);
+  assert.ok(all.length > 100);
+  for (const { text, verse } of all) assert.ok(text.trim() && verse >= 1 && verse <= 6236, text);
 });

@@ -22,9 +22,18 @@ Suno Quran lets people listen to the Quran in Arabic, with or without a spoken t
 
 ## My Quran Journey
 
-Shows listeners how well they can read the Quran, and so how much learning would help, without making anyone feel judged. It follows the order of a Qaida: letters, marks (zabar, zer, pesh), spelling (hijje), joining, and matching recitation to text. It is not about memorising or meaning.
+Shows listeners how well they can read the Quran, and so how much learning would help, without making anyone feel judged. It follows the order of a Qaida, so that someone who knows all three levels can begin reading from the Quran itself. It is not about memorising or meaning.
 
-- Words come from siparah 30 exactly as written there. Wrong options are other real words, never altered ones.
+| Level | Skills |
+| :--- | :--- |
+| Basic | Letters, marks (zabar, zer, pesh), spelling (hijje), joining, matching recitation to text |
+| Advanced | Long sounds, tanween, tashdeed, silent laam, short verses |
+| Hard | Noon saakin and tanween rules, qalqalah, longer madd, stopping, longer verses |
+
+- All levels are open. The next one is suggested after 8 right out of 10.
+- The rules, letter names and explanations were written by an AI agent and still need review by a qualified teacher.
+
+- Words come from Al-Fatiha and siparah 30 exactly as written there (`server/data/practice.json`). Wrong options are other real words, never altered ones.
 - It cannot judge pronunciation, and says so.
 
 Keep the tone kind:
@@ -34,7 +43,7 @@ Keep the tone kind:
 - Every stage says something true and encouraging, and leads to a next step.
 - Say that it does not measure faith.
 
-The stages are seed (0 to 3 right of 10), sapling (4 to 7), tree (8 or 9) and fruit (10).
+The stages are seed (0 to 3 right of 10 in a level), sapling (4 to 7), tree (8 or 9) and fruit (10).
 
 ## Translations
 
