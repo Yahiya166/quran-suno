@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Every surah, siparah and Hidayat page now has its own title, description and link preview, readable by search engines and chat apps. Added a sitemap, `robots.txt`, structured data and a preview image.
 - Each surah and siparah now remembers where the listener stopped, and playing it again carries on from that verse. "Start from the beginning" starts over.
 - Added a choice between browsing by surah or by siparah, saved in the browser, and a page for each siparah.
 - Added a choice of siparah division: Pakistan and India (default) or Saudi Arabia.

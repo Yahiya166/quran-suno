@@ -6,12 +6,14 @@ import Status from '../components/Status.jsx';
 import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
 import { fetchSurah, fetchTranslation } from '../lib/api.js';
+import { usePageMeta } from '../lib/pageMeta.js';
 import { indexOf, pickAnother } from '../lib/places.js';
 import { scriptOf } from '../lib/scripts.js';
 
 export default function HidayatPage() {
   const { t, translation, library, placeName, headingFont } = useSettings();
   const { track, playing, playFrom, toggle } = usePlayer();
+  usePageMeta(t.meta.hidayat);
   // Every visit starts with a new pick, other than the one still in the player.
   const [pick, setPick] = useState(() => pickAnother(library.hidayat, track?.hidayat));
   const [text, setText] = useState(null); // { arabic, meaning }, or { failed }

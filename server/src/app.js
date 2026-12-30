@@ -54,8 +54,13 @@ app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found' }));
 // In production the same server also serves the built React app.
 const dist = fileURLToPath(new URL('../../client/dist', import.meta.url));
 if (existsSync(dist)) {
-  app.use(express.static(dist));
-  app.get('/{*path}', (_req, res) => res.sendFile('index.html', { root: dist }));
+  app.use(express.static(dist, { redirect: false }));
+  // Pages made by client/seo.js have their own HTML; any other address gets the home page's.
+  app.get('/{*path}', (req, res) => {
+    res.sendFile(`${req.path}/index.html`, { root: dist }, (err) => {
+      if (err && !res.headersSent) res.sendFile('index.html', { root: dist });
+    });
+  });
 }
 
 app.use((err, _req, res, _next) => {

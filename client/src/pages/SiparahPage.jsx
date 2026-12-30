@@ -7,6 +7,7 @@ import Status from '../components/Status.jsx';
 import Verses from '../components/Verses.jsx';
 import { usePlayer } from '../context/PlayerContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { usePageMeta } from '../lib/pageMeta.js';
 import { savedInSiparah, siparahSections, siparahStart, verseAt } from '../lib/places.js';
 
 export default function SiparahPage() {
@@ -19,6 +20,8 @@ export default function SiparahPage() {
   const saved = savedInSiparah(siparahs, progress, number);
   const sections = useMemo(() => (exists ? siparahSections(siparahs, surahs, number) : []), [exists, siparahs, surahs, number]);
   const playVerse = useCallback((surah, index) => playSiparah(number, { surah, index }), [playSiparah, number]);
+
+  usePageMeta(exists && t.meta.siparah(number));
 
   useEffect(() => {
     window.scrollTo(0, 0);

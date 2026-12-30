@@ -1,6 +1,33 @@
 export const strings = {
   en: {
     appName: 'Suno Quran',
+    // Shown in search results, browser tabs and link previews.
+    meta: {
+      home: {
+        title: 'Suno Quran: Listen to the Quran with Urdu translation',
+        description:
+          'Listen to all 114 surahs and 30 siparahs in Arabic with spoken translation in Urdu, English and more. Pick a reciter, read along, and carry on where you stopped.',
+      },
+      hidayat: {
+        title: 'Hidayat: a verse of guidance from the Quran | Suno Quran',
+        description: 'Hear one verse of guidance from the Quran, chosen at random, in Arabic with its translation in Urdu, English and more.',
+      },
+      surah: ({ number, name, meaning, ayahCount }, arabic) => ({
+        title: `Surah ${name} (${arabic}) with Urdu translation | Suno Quran`,
+        description: `Listen to Surah ${name} (${meaning}), surah ${number} of the Quran, ${ayahCount} verses, in Arabic with audio translation in Urdu, English and more. Read along verse by verse.`,
+      }),
+      siparah: (n) => ({
+        title: `Siparah ${n} (Para ${n}, Juz ${n}) with Urdu translation | Suno Quran`,
+        description: `Listen to siparah ${n} of the Quran, also called para or juz ${n}, in Arabic with audio translation in Urdu, English and more. Read along verse by verse.`,
+      }),
+      features: [
+        'Quran recitation by five reciters',
+        'Spoken translation in Urdu, English and other languages',
+        'Browse by surah or siparah',
+        'Continue from the last verse heard',
+        'Hidayat: a random verse of guidance',
+      ],
+    },
     headline: 'Listen to the Quran in a language you understand',
     intro: 'You don’t need to know how to read it. Choose how you want to listen, then press play.',
     howToListen: 'How do you want to listen?',
@@ -66,6 +93,25 @@ export const strings = {
   },
   ur: {
     appName: 'سنو قرآن',
+    meta: {
+      home: {
+        title: 'سنو قرآن: اردو ترجمے کے ساتھ قرآن سنیں',
+        description:
+          'تمام 114 سورتیں اور 30 سیپارے عربی تلاوت اور اردو، انگریزی اور دیگر زبانوں کے صوتی ترجمے کے ساتھ سنیں۔ قاری چنیں، ساتھ پڑھیں، اور جہاں چھوڑا وہیں سے جاری رکھیں۔',
+      },
+      hidayat: {
+        title: 'ہدایت: قرآن سے ایک آیت | سنو قرآن',
+        description: 'قرآن سے ہدایت کی ایک آیت سنیں، عربی تلاوت اور اردو یا کسی اور زبان کے ترجمے کے ساتھ۔',
+      },
+      surah: ({ ayahCount }, arabic) => ({
+        title: `سورۃ ${arabic} اردو ترجمے کے ساتھ | سنو قرآن`,
+        description: `سورۃ ${arabic} کی ${ayahCount} آیات عربی تلاوت اور اردو، انگریزی اور دیگر زبانوں کے صوتی ترجمے کے ساتھ سنیں اور پڑھیں۔`,
+      }),
+      siparah: (n) => ({
+        title: `سیپارہ ${n} (پارہ ${n}) اردو ترجمے کے ساتھ | سنو قرآن`,
+        description: `قرآن کا سیپارہ ${n} عربی تلاوت اور اردو، انگریزی اور دیگر زبانوں کے صوتی ترجمے کے ساتھ سنیں اور پڑھیں۔`,
+      }),
+    },
     headline: 'قرآن سنیں، اپنی زبان میں سمجھیں',
     intro: 'پڑھنا آنا ضروری نہیں۔ سننے کا طریقہ چنیں اور پلے کا بٹن دبائیں۔',
     howToListen: 'آپ کیسے سننا چاہتے ہیں؟',
