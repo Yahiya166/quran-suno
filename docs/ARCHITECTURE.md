@@ -15,8 +15,8 @@ flowchart LR
 
 | File | Role |
 | :--- | :--- |
-| `src/index.js` | Connects to MongoDB and starts listening |
-| `src/app.js` | Routes, error handling, and the built client in production |
+| `src/index.js` | Starts listening, except on Vercel |
+| `src/app.js` | MongoDB connection, routes, error handling, and the built client in production |
 | `src/config.js` | Environment, reciters, translations, data sources |
 | `src/quran.js` | Loads surah text and translations |
 | `src/SurahText.js` | MongoDB model: one document per surah per edition |
@@ -45,6 +45,8 @@ The source joins the opening Bismillah to ayah 1. `splitBismillah` separates it 
 
 ## Development and production
 
-In development, Vite serves the client on port 5173 and passes `/api` to port 5000. In production, the Express server also serves `client/dist`.
+In development, Vite serves the client on port 5173 and passes `/api` to port 5000. With `npm start`, the Express server also serves `client/dist`.
+
+On Vercel, `vercel.json` defines two services. Requests under `/api` go to `server`, which runs `src/app.js` as a function. Everything else goes to `client`, where page addresses fall back to `index.html`. The browser calls the API, not the client service, so no service binding is needed.
 
 [context/codebase-graph.json](context/codebase-graph.json) lists the source files and what each one imports.
