@@ -1,0 +1,914 @@
+[
+ {
+  "number": 1,
+  "arabicName": "سُورَةُ ٱلْفَاتِحَةِ",
+  "name": "Al-Faatiha",
+  "meaning": "The Opening",
+  "ayahCount": 7,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 2,
+  "arabicName": "سُورَةُ البَقَرَةِ",
+  "name": "Al-Baqara",
+  "meaning": "The Cow",
+  "ayahCount": 286,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 3,
+  "arabicName": "سُورَةُ آلِ عِمۡرَانَ",
+  "name": "Aal-i-Imraan",
+  "meaning": "The Family of Imraan",
+  "ayahCount": 200,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 4,
+  "arabicName": "سُورَةُ النِّسَاءِ",
+  "name": "An-Nisaa",
+  "meaning": "The Women",
+  "ayahCount": 176,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 5,
+  "arabicName": "سُورَةُ المَائـِدَةِ",
+  "name": "Al-Maaida",
+  "meaning": "The Table",
+  "ayahCount": 120,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 6,
+  "arabicName": "سُورَةُ الأَنۡعَامِ",
+  "name": "Al-An'aam",
+  "meaning": "The Cattle",
+  "ayahCount": 165,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 7,
+  "arabicName": "سُورَةُ الأَعۡرَافِ",
+  "name": "Al-A'raaf",
+  "meaning": "The Heights",
+  "ayahCount": 206,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 8,
+  "arabicName": "سُورَةُ الأَنفَالِ",
+  "name": "Al-Anfaal",
+  "meaning": "The Spoils of War",
+  "ayahCount": 75,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 9,
+  "arabicName": "سُورَةُ التَّوۡبَةِ",
+  "name": "At-Tawba",
+  "meaning": "The Repentance",
+  "ayahCount": 129,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 10,
+  "arabicName": "سُورَةُ يُونُسَ",
+  "name": "Yunus",
+  "meaning": "Jonas",
+  "ayahCount": 109,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 11,
+  "arabicName": "سُورَةُ هُودٍ",
+  "name": "Hud",
+  "meaning": "Hud",
+  "ayahCount": 123,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 12,
+  "arabicName": "سُورَةُ يُوسُفَ",
+  "name": "Yusuf",
+  "meaning": "Joseph",
+  "ayahCount": 111,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 13,
+  "arabicName": "سُورَةُ الرَّعۡدِ",
+  "name": "Ar-Ra'd",
+  "meaning": "The Thunder",
+  "ayahCount": 43,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 14,
+  "arabicName": "سُورَةُ إِبۡرَاهِيمَ",
+  "name": "Ibrahim",
+  "meaning": "Abraham",
+  "ayahCount": 52,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 15,
+  "arabicName": "سُورَةُ الحِجۡرِ",
+  "name": "Al-Hijr",
+  "meaning": "The Rock",
+  "ayahCount": 99,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 16,
+  "arabicName": "سُورَةُ النَّحۡلِ",
+  "name": "An-Nahl",
+  "meaning": "The Bee",
+  "ayahCount": 128,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 17,
+  "arabicName": "سُورَةُ الإِسۡرَاءِ",
+  "name": "Al-Israa",
+  "meaning": "The Night Journey",
+  "ayahCount": 111,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 18,
+  "arabicName": "سُورَةُ الكَهۡفِ",
+  "name": "Al-Kahf",
+  "meaning": "The Cave",
+  "ayahCount": 110,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 19,
+  "arabicName": "سُورَةُ مَرۡيَمَ",
+  "name": "Maryam",
+  "meaning": "Mary",
+  "ayahCount": 98,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 20,
+  "arabicName": "سُورَةُ طه",
+  "name": "Taa-Haa",
+  "meaning": "Taa-Haa",
+  "ayahCount": 135,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 21,
+  "arabicName": "سُورَةُ الأَنبِيَاءِ",
+  "name": "Al-Anbiyaa",
+  "meaning": "The Prophets",
+  "ayahCount": 112,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 22,
+  "arabicName": "سُورَةُ الحَجِّ",
+  "name": "Al-Hajj",
+  "meaning": "The Pilgrimage",
+  "ayahCount": 78,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 23,
+  "arabicName": "سُورَةُ المُؤۡمِنُونَ",
+  "name": "Al-Muminoon",
+  "meaning": "The Believers",
+  "ayahCount": 118,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 24,
+  "arabicName": "سُورَةُ النُّورِ",
+  "name": "An-Noor",
+  "meaning": "The Light",
+  "ayahCount": 64,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 25,
+  "arabicName": "سُورَةُ الفُرۡقَانِ",
+  "name": "Al-Furqaan",
+  "meaning": "The Criterion",
+  "ayahCount": 77,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 26,
+  "arabicName": "سُورَةُ الشُّعَرَاءِ",
+  "name": "Ash-Shu'araa",
+  "meaning": "The Poets",
+  "ayahCount": 227,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 27,
+  "arabicName": "سُورَةُ النَّمۡلِ",
+  "name": "An-Naml",
+  "meaning": "The Ant",
+  "ayahCount": 93,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 28,
+  "arabicName": "سُورَةُ القَصَصِ",
+  "name": "Al-Qasas",
+  "meaning": "The Stories",
+  "ayahCount": 88,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 29,
+  "arabicName": "سُورَةُ العَنكَبُوتِ",
+  "name": "Al-Ankaboot",
+  "meaning": "The Spider",
+  "ayahCount": 69,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 30,
+  "arabicName": "سُورَةُ الرُّومِ",
+  "name": "Ar-Room",
+  "meaning": "The Romans",
+  "ayahCount": 60,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 31,
+  "arabicName": "سُورَةُ لُقۡمَانَ",
+  "name": "Luqman",
+  "meaning": "Luqman",
+  "ayahCount": 34,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 32,
+  "arabicName": "سُورَةُ السَّجۡدَةِ",
+  "name": "As-Sajda",
+  "meaning": "The Prostration",
+  "ayahCount": 30,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 33,
+  "arabicName": "سُورَةُ الأَحۡزَابِ",
+  "name": "Al-Ahzaab",
+  "meaning": "The Clans",
+  "ayahCount": 73,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 34,
+  "arabicName": "سُورَةُ سَبَإٍ",
+  "name": "Saba",
+  "meaning": "Sheba",
+  "ayahCount": 54,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 35,
+  "arabicName": "سُورَةُ فَاطِرٍ",
+  "name": "Faatir",
+  "meaning": "The Originator",
+  "ayahCount": 45,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 36,
+  "arabicName": "سُورَةُ يسٓ",
+  "name": "Yaseen",
+  "meaning": "Yaseen",
+  "ayahCount": 83,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 37,
+  "arabicName": "سُورَةُ الصَّافَّاتِ",
+  "name": "As-Saaffaat",
+  "meaning": "Those drawn up in Ranks",
+  "ayahCount": 182,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 38,
+  "arabicName": "سُورَةُ صٓ",
+  "name": "Saad",
+  "meaning": "The letter Saad",
+  "ayahCount": 88,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 39,
+  "arabicName": "سُورَةُ الزُّمَرِ",
+  "name": "Az-Zumar",
+  "meaning": "The Groups",
+  "ayahCount": 75,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 40,
+  "arabicName": "سُورَةُ غَافِرٍ",
+  "name": "Ghafir",
+  "meaning": "The Forgiver",
+  "ayahCount": 85,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 41,
+  "arabicName": "سُورَةُ فُصِّلَتۡ",
+  "name": "Fussilat",
+  "meaning": "Explained in detail",
+  "ayahCount": 54,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 42,
+  "arabicName": "سُورَةُ الشُّورَىٰ",
+  "name": "Ash-Shura",
+  "meaning": "Consultation",
+  "ayahCount": 53,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 43,
+  "arabicName": "سُورَةُ الزُّخۡرُفِ",
+  "name": "Az-Zukhruf",
+  "meaning": "Ornaments of gold",
+  "ayahCount": 89,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 44,
+  "arabicName": "سُورَةُ الدُّخَانِ",
+  "name": "Ad-Dukhaan",
+  "meaning": "The Smoke",
+  "ayahCount": 59,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 45,
+  "arabicName": "سُورَةُ الجَاثِيَةِ",
+  "name": "Al-Jaathiya",
+  "meaning": "Crouching",
+  "ayahCount": 37,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 46,
+  "arabicName": "سُورَةُ الأَحۡقَافِ",
+  "name": "Al-Ahqaf",
+  "meaning": "The Dunes",
+  "ayahCount": 35,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 47,
+  "arabicName": "سُورَةُ مُحَمَّدٍ",
+  "name": "Muhammad",
+  "meaning": "Muhammad",
+  "ayahCount": 38,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 48,
+  "arabicName": "سُورَةُ الفَتۡحِ",
+  "name": "Al-Fath",
+  "meaning": "The Victory",
+  "ayahCount": 29,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 49,
+  "arabicName": "سُورَةُ الحُجُرَاتِ",
+  "name": "Al-Hujuraat",
+  "meaning": "The Inner Apartments",
+  "ayahCount": 18,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 50,
+  "arabicName": "سُورَةُ قٓ",
+  "name": "Qaaf",
+  "meaning": "The letter Qaaf",
+  "ayahCount": 45,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 51,
+  "arabicName": "سُورَةُ الذَّارِيَاتِ",
+  "name": "Adh-Dhaariyat",
+  "meaning": "The Winnowing Winds",
+  "ayahCount": 60,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 52,
+  "arabicName": "سُورَةُ الطُّورِ",
+  "name": "At-Tur",
+  "meaning": "The Mount",
+  "ayahCount": 49,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 53,
+  "arabicName": "سُورَةُ النَّجۡمِ",
+  "name": "An-Najm",
+  "meaning": "The Star",
+  "ayahCount": 62,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 54,
+  "arabicName": "سُورَةُ القَمَرِ",
+  "name": "Al-Qamar",
+  "meaning": "The Moon",
+  "ayahCount": 55,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 55,
+  "arabicName": "سُورَةُ الرَّحۡمَٰن",
+  "name": "Ar-Rahmaan",
+  "meaning": "The Beneficent",
+  "ayahCount": 78,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 56,
+  "arabicName": "سُورَةُ الوَاقِعَةِ",
+  "name": "Al-Waaqia",
+  "meaning": "The Inevitable",
+  "ayahCount": 96,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 57,
+  "arabicName": "سُورَةُ الحَدِيدِ",
+  "name": "Al-Hadid",
+  "meaning": "The Iron",
+  "ayahCount": 29,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 58,
+  "arabicName": "سُورَةُ المُجَادلَةِ",
+  "name": "Al-Mujaadila",
+  "meaning": "The Pleading Woman",
+  "ayahCount": 22,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 59,
+  "arabicName": "سُورَةُ الحَشۡرِ",
+  "name": "Al-Hashr",
+  "meaning": "The Exile",
+  "ayahCount": 24,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 60,
+  "arabicName": "سُورَةُ المُمۡتَحنَةِ",
+  "name": "Al-Mumtahana",
+  "meaning": "She that is to be examined",
+  "ayahCount": 13,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 61,
+  "arabicName": "سُورَةُ الصَّفِّ",
+  "name": "As-Saff",
+  "meaning": "The Ranks",
+  "ayahCount": 14,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 62,
+  "arabicName": "سُورَةُ الجُمُعَةِ",
+  "name": "Al-Jumu'a",
+  "meaning": "Friday",
+  "ayahCount": 11,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 63,
+  "arabicName": "سُورَةُ المُنَافِقُونَ",
+  "name": "Al-Munaafiqoon",
+  "meaning": "The Hypocrites",
+  "ayahCount": 11,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 64,
+  "arabicName": "سُورَةُ التَّغَابُنِ",
+  "name": "At-Taghaabun",
+  "meaning": "Mutual Disillusion",
+  "ayahCount": 18,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 65,
+  "arabicName": "سُورَةُ الطَّلَاقِ",
+  "name": "At-Talaaq",
+  "meaning": "Divorce",
+  "ayahCount": 12,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 66,
+  "arabicName": "سُورَةُ التَّحۡرِيمِ",
+  "name": "At-Tahrim",
+  "meaning": "The Prohibition",
+  "ayahCount": 12,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 67,
+  "arabicName": "سُورَةُ المُلۡكِ",
+  "name": "Al-Mulk",
+  "meaning": "The Sovereignty",
+  "ayahCount": 30,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 68,
+  "arabicName": "سُورَةُ القَلَمِ",
+  "name": "Al-Qalam",
+  "meaning": "The Pen",
+  "ayahCount": 52,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 69,
+  "arabicName": "سُورَةُ الحَاقَّةِ",
+  "name": "Al-Haaqqa",
+  "meaning": "The Reality",
+  "ayahCount": 52,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 70,
+  "arabicName": "سُورَةُ المَعَارِجِ",
+  "name": "Al-Ma'aarij",
+  "meaning": "The Ascending Stairways",
+  "ayahCount": 44,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 71,
+  "arabicName": "سُورَةُ نُوحٍ",
+  "name": "Nooh",
+  "meaning": "Noah",
+  "ayahCount": 28,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 72,
+  "arabicName": "سُورَةُ الجِنِّ",
+  "name": "Al-Jinn",
+  "meaning": "The Jinn",
+  "ayahCount": 28,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 73,
+  "arabicName": "سُورَةُ المُزَّمِّلِ",
+  "name": "Al-Muzzammil",
+  "meaning": "The Enshrouded One",
+  "ayahCount": 20,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 74,
+  "arabicName": "سُورَةُ المُدَّثِّرِ",
+  "name": "Al-Muddaththir",
+  "meaning": "The Cloaked One",
+  "ayahCount": 56,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 75,
+  "arabicName": "سُورَةُ القِيَامَةِ",
+  "name": "Al-Qiyaama",
+  "meaning": "The Resurrection",
+  "ayahCount": 40,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 76,
+  "arabicName": "سُورَةُ الإِنسَانِ",
+  "name": "Al-Insaan",
+  "meaning": "Man",
+  "ayahCount": 31,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 77,
+  "arabicName": "سُورَةُ المُرۡسَلَاتِ",
+  "name": "Al-Mursalaat",
+  "meaning": "The Emissaries",
+  "ayahCount": 50,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 78,
+  "arabicName": "سُورَةُ النَّبَإِ",
+  "name": "An-Naba",
+  "meaning": "The Announcement",
+  "ayahCount": 40,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 79,
+  "arabicName": "سُورَةُ النَّازِعَاتِ",
+  "name": "An-Naazi'aat",
+  "meaning": "Those who drag forth",
+  "ayahCount": 46,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 80,
+  "arabicName": "سُورَةُ عَبَسَ",
+  "name": "Abasa",
+  "meaning": "He frowned",
+  "ayahCount": 42,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 81,
+  "arabicName": "سُورَةُ التَّكۡوِيرِ",
+  "name": "At-Takwir",
+  "meaning": "The Overthrowing",
+  "ayahCount": 29,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 82,
+  "arabicName": "سُورَةُ الانفِطَارِ",
+  "name": "Al-Infitaar",
+  "meaning": "The Cleaving",
+  "ayahCount": 19,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 83,
+  "arabicName": "سُورَةُ المُطَفِّفِينَ",
+  "name": "Al-Mutaffifin",
+  "meaning": "Defrauding",
+  "ayahCount": 36,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 84,
+  "arabicName": "سُورَةُ الانشِقَاقِ",
+  "name": "Al-Inshiqaaq",
+  "meaning": "The Splitting Open",
+  "ayahCount": 25,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 85,
+  "arabicName": "سُورَةُ البُرُوجِ",
+  "name": "Al-Burooj",
+  "meaning": "The Constellations",
+  "ayahCount": 22,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 86,
+  "arabicName": "سُورَةُ الطَّارِقِ",
+  "name": "At-Taariq",
+  "meaning": "The Morning Star",
+  "ayahCount": 17,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 87,
+  "arabicName": "سُورَةُ الأَعۡلَىٰ",
+  "name": "Al-A'laa",
+  "meaning": "The Most High",
+  "ayahCount": 19,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 88,
+  "arabicName": "سُورَةُ الغَاشِيَةِ",
+  "name": "Al-Ghaashiya",
+  "meaning": "The Overwhelming",
+  "ayahCount": 26,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 89,
+  "arabicName": "سُورَةُ الفَجۡرِ",
+  "name": "Al-Fajr",
+  "meaning": "The Dawn",
+  "ayahCount": 30,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 90,
+  "arabicName": "سُورَةُ البَلَدِ",
+  "name": "Al-Balad",
+  "meaning": "The City",
+  "ayahCount": 20,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 91,
+  "arabicName": "سُورَةُ الشَّمۡسِ",
+  "name": "Ash-Shams",
+  "meaning": "The Sun",
+  "ayahCount": 15,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 92,
+  "arabicName": "سُورَةُ اللَّيۡلِ",
+  "name": "Al-Lail",
+  "meaning": "The Night",
+  "ayahCount": 21,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 93,
+  "arabicName": "سُورَةُ الضُّحَىٰ",
+  "name": "Ad-Dhuhaa",
+  "meaning": "The Morning Hours",
+  "ayahCount": 11,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 94,
+  "arabicName": "سُورَةُ الشَّرۡحِ",
+  "name": "Ash-Sharh",
+  "meaning": "The Consolation",
+  "ayahCount": 8,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 95,
+  "arabicName": "سُورَةُ التِّينِ",
+  "name": "At-Tin",
+  "meaning": "The Fig",
+  "ayahCount": 8,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 96,
+  "arabicName": "سُورَةُ العَلَقِ",
+  "name": "Al-Alaq",
+  "meaning": "The Clot",
+  "ayahCount": 19,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 97,
+  "arabicName": "سُورَةُ القَدۡرِ",
+  "name": "Al-Qadr",
+  "meaning": "The Power, Fate",
+  "ayahCount": 5,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 98,
+  "arabicName": "سُورَةُ البَيِّنَةِ",
+  "name": "Al-Bayyina",
+  "meaning": "The Evidence",
+  "ayahCount": 8,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 99,
+  "arabicName": "سُورَةُ الزَّلۡزَلَةِ",
+  "name": "Az-Zalzala",
+  "meaning": "The Earthquake",
+  "ayahCount": 8,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 100,
+  "arabicName": "سُورَةُ العَادِيَاتِ",
+  "name": "Al-Aadiyaat",
+  "meaning": "The Chargers",
+  "ayahCount": 11,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 101,
+  "arabicName": "سُورَةُ القَارِعَةِ",
+  "name": "Al-Qaari'a",
+  "meaning": "The Calamity",
+  "ayahCount": 11,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 102,
+  "arabicName": "سُورَةُ التَّكَاثُرِ",
+  "name": "At-Takaathur",
+  "meaning": "Competition",
+  "ayahCount": 8,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 103,
+  "arabicName": "سُورَةُ العَصۡرِ",
+  "name": "Al-Asr",
+  "meaning": "The Declining Day, Epoch",
+  "ayahCount": 3,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 104,
+  "arabicName": "سُورَةُ الهُمَزَةِ",
+  "name": "Al-Humaza",
+  "meaning": "The Traducer",
+  "ayahCount": 9,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 105,
+  "arabicName": "سُورَةُ الفِيلِ",
+  "name": "Al-Fil",
+  "meaning": "The Elephant",
+  "ayahCount": 5,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 106,
+  "arabicName": "سُورَةُ قُرَيۡشٍ",
+  "name": "Quraish",
+  "meaning": "Quraysh",
+  "ayahCount": 4,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 107,
+  "arabicName": "سُورَةُ المَاعُونِ",
+  "name": "Al-Maa'un",
+  "meaning": "Almsgiving",
+  "ayahCount": 7,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 108,
+  "arabicName": "سُورَةُ الكَوۡثَرِ",
+  "name": "Al-Kawthar",
+  "meaning": "Abundance",
+  "ayahCount": 3,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 109,
+  "arabicName": "سُورَةُ الكَافِرُونَ",
+  "name": "Al-Kaafiroon",
+  "meaning": "The Disbelievers",
+  "ayahCount": 6,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 110,
+  "arabicName": "سُورَةُ النَّصۡرِ",
+  "name": "An-Nasr",
+  "meaning": "Divine Support",
+  "ayahCount": 3,
+  "revelation": "Medinan"
+ },
+ {
+  "number": 111,
+  "arabicName": "سُورَةُ المَسَدِ",
+  "name": "Al-Masad",
+  "meaning": "The Palm Fibre",
+  "ayahCount": 5,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 112,
+  "arabicName": "سُورَةُ الإِخۡلَاصِ",
+  "name": "Al-Ikhlaas",
+  "meaning": "Sincerity",
+  "ayahCount": 4,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 113,
+  "arabicName": "سُورَةُ الفَلَقِ",
+  "name": "Al-Falaq",
+  "meaning": "The Dawn",
+  "ayahCount": 5,
+  "revelation": "Meccan"
+ },
+ {
+  "number": 114,
+  "arabicName": "سُورَةُ النَّاسِ",
+  "name": "An-Naas",
+  "meaning": "Mankind",
+  "ayahCount": 6,
+  "revelation": "Meccan"
+ }
+]

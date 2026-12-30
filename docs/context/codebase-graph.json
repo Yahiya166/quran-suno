@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "projectName": "Suno Quran",
+    "generatedAt": "2026-12-30T11:04:05.213Z",
+    "totalNodes": 27,
+    "totalEdges": 47,
+    "nodeTypes": [
+      "App",
+      "Component",
+      "Context",
+      "Style",
+      "Library",
+      "Page",
+      "Model",
+      "Server",
+      "Endpoint"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "client/src/App.jsx",
+      "label": "App",
+      "type": "App",
+      "file": "client/src/App.jsx",
+      "exports": [
+        "App"
+      ]
+    },
+    {
+      "id": "client/src/components/Header.jsx",
+      "label": "Header",
+      "type": "Component",
+      "file": "client/src/components/Header.jsx",
+      "exports": [
+        "Header"
+      ]
+    },
+    {
+      "id": "client/src/components/ListenOptions.jsx",
+      "label": "ListenOptions",
+      "type": "Component",
+      "file": "client/src/components/ListenOptions.jsx",
+      "exports": [
+        "ListenOptions"
+      ]
+    },
+    {
+      "id": "client/src/components/PlayerBar.jsx",
+      "label": "PlayerBar",
+      "type": "Component",
+      "file": "client/src/components/PlayerBar.jsx",
+      "exports": [
+        "PlayerBar"
+      ]
+    },
+    {
+      "id": "client/src/components/Star.jsx",
+      "label": "Star",
+      "type": "Component",
+      "file": "client/src/components/Star.jsx",
+      "exports": [
+        "Star"
+      ]
+    },
+    {
+      "id": "client/src/components/Status.jsx",
+      "label": "Status",
+      "type": "Component",
+      "file": "client/src/components/Status.jsx",
+      "exports": [
+        "Status"
+      ]
+    },
+    {
+      "id": "client/src/components/SurahCard.jsx",
+      "label": "SurahCard",
+      "type": "Component",
+      "file": "client/src/components/SurahCard.jsx",
+      "exports": [
+        "SurahCard"
+      ]
+    },
+    {
+      "id": "client/src/context/PlayerContext.jsx",
+      "label": "PlayerContext",
+      "type": "Context",
+      "file": "client/src/context/PlayerContext.jsx",
+      "exports": [
+        "usePlayer",
+        "PlayerProvider"
+      ]
+    },
+    {
+      "id": "client/src/context/SettingsContext.jsx",
+      "label": "SettingsContext",
+      "type": "Context",
+      "file": "client/src/context/SettingsContext.jsx",
+      "exports": [
+        "useSettings",
+        "SettingsProvider"
+      ]
+    },
+    {
+      "id": "client/src/index.css",
+      "label": "index",
+      "type": "Style",
+      "file": "client/src/index.css",
+      "exports": []
+    },
+    {
+      "id": "client/src/lib/api.js",
+      "label": "api",
+      "type": "Library",
+      "file": "client/src/lib/api.js",
+      "exports": [
+        "fetchLibrary",
+        "fetchSurah",
+        "fetchTranslation"
+      ]
+    },
+    {
+      "id": "client/src/lib/search.js",
+      "label": "search",
+      "type": "Library",
+      "file": "client/src/lib/search.js",
+      "exports": [
+        "plainArabic",
+        "searchSurahs"
+      ]
+    },
+    {
+      "id": "client/src/lib/storage.js",
+      "label": "storage",
+      "type": "Library",
+      "file": "client/src/lib/storage.js",
+      "exports": [
+        "load",
+        "save"
+      ]
+    },
+    {
+      "id": "client/src/lib/strings.js",
+      "label": "strings",
+      "type": "Library",
+      "file": "client/src/lib/strings.js",
+      "exports": [
+        "strings"
+      ]
+    },
+    {
+      "id": "client/src/main.jsx",
+      "label": "main",
+      "type": "App",
+      "file": "client/src/main.jsx",
+      "exports": []
+    },
+    {
+      "id": "client/src/pages/Home.jsx",
+      "label": "Home",
+      "type": "Page",
+      "file": "client/src/pages/Home.jsx",
+      "exports": [
+        "Home"
+      ]
+    },
+    {
+      "id": "client/src/pages/SurahPage.jsx",
+      "label": "SurahPage",
+      "type": "Page",
+      "file": "client/src/pages/SurahPage.jsx",
+      "exports": [
+        "SurahPage"
+      ]
+    },
+    {
+      "id": "server/src/SurahText.js",
+      "label": "SurahText",
+      "type": "Model",
+      "file": "server/src/SurahText.js",
+      "exports": [
+        "SurahText"
+      ]
+    },
+    {
+      "id": "server/src/app.js",
+      "label": "app",
+      "type": "Server",
+      "file": "server/src/app.js",
+      "exports": [
+        "app"
+      ]
+    },
+    {
+      "id": "server/src/config.js",
+      "label": "config",
+      "type": "Server",
+      "file": "server/src/config.js",
+      "exports": [
+        "PORT",
+        "MONGODB_URI",
+        "TEXT_API",
+        "ARABIC_TEXT",
+        "LISTEN_OPTIONS"
+      ]
+    },
+    {
+      "id": "server/src/index.js",
+      "label": "index",
+      "type": "Server",
+      "file": "server/src/index.js",
+      "exports": []
+    },
+    {
+      "id": "server/src/quran.js",
+      "label": "quran",
+      "type": "Server",
+      "file": "server/src/quran.js",
+      "exports": [
+        "surahs",
+        "fetchUpstream",
+        "saveText",
+        "splitBismillah",
+        "getSurah",
+        "getTranslation"
+      ]
+    },
+    {
+      "id": "server/src/seed.js",
+      "label": "seed",
+      "type": "Server",
+      "file": "server/src/seed.js",
+      "exports": []
+    },
+    {
+      "id": "GET /api/health",
+      "label": "GET /api/health",
+      "type": "Endpoint",
+      "file": "server/src/app.js",
+      "exports": []
+    },
+    {
+      "id": "GET /api/library",
+      "label": "GET /api/library",
+      "type": "Endpoint",
+      "file": "server/src/app.js",
+      "exports": []
+    },
+    {
+      "id": "GET /api/surahs/:number",
+      "label": "GET /api/surahs/:number",
+      "type": "Endpoint",
+      "file": "server/src/app.js",
+      "exports": []
+    },
+    {
+      "id": "GET /api/surahs/:number/translations/:code",
+      "label": "GET /api/surahs/:number/translations/:code",
+      "type": "Endpoint",
+      "file": "server/src/app.js",
+      "exports": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/components/Header.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/components/PlayerBar.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/lib/strings.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/pages/Home.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/App.jsx",
+      "target": "client/src/pages/SurahPage.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/Header.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/ListenOptions.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/PlayerBar.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/PlayerBar.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SurahCard.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SurahCard.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/components/SurahCard.jsx",
+      "target": "client/src/components/Star.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/PlayerContext.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/PlayerContext.jsx",
+      "target": "client/src/lib/storage.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/PlayerContext.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/SettingsContext.jsx",
+      "target": "client/src/lib/search.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/SettingsContext.jsx",
+      "target": "client/src/lib/storage.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/context/SettingsContext.jsx",
+      "target": "client/src/lib/strings.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/main.jsx",
+      "target": "client/src/index.css",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/main.jsx",
+      "target": "client/src/App.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/components/ListenOptions.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/components/SurahCard.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/Home.jsx",
+      "target": "client/src/lib/search.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/ListenOptions.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/Star.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/components/Status.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/context/PlayerContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/context/SettingsContext.jsx",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "client/src/pages/SurahPage.jsx",
+      "target": "client/src/lib/api.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "server/src/config.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "server/src/quran.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/index.js",
+      "target": "server/src/app.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/index.js",
+      "target": "server/src/config.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/quran.js",
+      "target": "server/src/config.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/quran.js",
+      "target": "server/src/SurahText.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/seed.js",
+      "target": "server/src/config.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/seed.js",
+      "target": "server/src/quran.js",
+      "relationship": "IMPORTS"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "GET /api/health",
+      "relationship": "SERVES"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "GET /api/library",
+      "relationship": "SERVES"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "GET /api/surahs/:number",
+      "relationship": "SERVES"
+    },
+    {
+      "source": "server/src/app.js",
+      "target": "GET /api/surahs/:number/translations/:code",
+      "relationship": "SERVES"
+    }
+  ]
+}
